@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-18",
+  "crawled_at": "2026-12-18T07:30:04.727814",
+  "total_papers": 10,
+  "papers": [
+    {
+      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+      "url": "https://huggingface.co/papers/2612.27404",
+      "published": "2026-12-18T07:29:51.832968",
+      "likes": 37,
+      "institution": "maum-ai11",
+      "paper_link": "https://arxiv.org/abs/2612.27404",
+      "code_link": "https://github.com/huggingface",
+      "abstract": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone in both simulation and the real world. These robot failures do not arise from a single capability bottleneck but rather from the compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which collectively obstruct shared workspaces and require human recovery. Our metrics capture episode completion, team efficiency, human burden, human delayed time, robot contribution, and robot response, providing a comprehensive assessment of collaborative performance."
+    },
+    {
+      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+      "url": "https://huggingface.co/papers/2612.29238",
+      "published": "2026-12-18T07:29:51.832968",
+      "likes": 34,
+      "institution": "OpenEnvision1661",
+      "paper_link": "https://arxiv.org/abs/2612.29238",
+      "code_link": "https://github.com/huggingface",
+      "abstract": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos. A shared next-state protocol maps each specification to a model's native interface, records unsupported controls, and evaluates all outputs as videos, enabling capability-level comparison across paradigms. WorldAtlas measures generative quality, spatiotemporal consistency, physical plausibility, and controllability, with additional long-horizon revisitation tests for memory. We audit metrics for discriminative power, robustness, redundancy, and agreement with human judgments, and introduce complementary measures where existing metrics leave gaps. Across 44 models/variants and 113 leaderboard runs, we find a recurring tension between perceptual fidelity and world consistency: strong visual quality often accompanies weak camera control or implausible dynamics. Interactive rollouts can remain locally smooth while losing action fidelity and scene recoverability. Among 19 models evaluated at both 30 and 60 seconds, strict action accuracy decreases for 18 and rendering recovery for 17. WorldAtlas reframes progress toward world intelligence as reconciling open-ended generation with the physical and causal constraints of a persistent world."
+    },
+    {
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "url": "https://huggingface.co/papers/2612.29072",
+      "published": "2026-12-18T07:29:51.832968",
+      "likes": 32,
+      "institution": "National University of Singapore121",
+      "paper_link": "https://arxiv.org/abs/2612.29072",
+      "code_link": "https://github.com/huggingface",
+      "abstract": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into short and verifiable tasks. The Thinking Allowance Reward addresses the second by discounting a success only for thinking beyond a per-turn allowance. At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks. On LIBERO, PEAR-Go reduces training costs by over 80% and inference token costs by 78%, while improving success rates from 73.4% to 76.5%. On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%."
+    },
+    {
+      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+      "url": "https://huggingface.co/papers/2612.29132",
+      "published": "2026-12-18T07:29:51.832968",
+      "likes": 14,
+      "institution": "LARK Lab@HKUST (GZ)31",
+      "paper_link": "https://arxiv.org/abs/2612.29132",
+      "code_link": "https://github.com/huggingface",
+      "abstract": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nested-loops protocol: each layer encapsulates a self-contained self-improvement loop, while an outer layer optimizes the improvement mechanism beneath it and evaluates each candidate by executing that inner loop. Recurva realizes this protocol through modular loop layers that separate method-visible feedback (X) from sealed held-out evaluation (Y), paired with cross-layer nesting policies, hierarchical resource accounting, immutable snapshots, and persistent event logs. As a case study, we instantiate Harness$^2$, a two-layer harness-improvement algorithm, on Recurva: it raises the reproduction rate on CyberGym from 28.47% to 42.87%, yet yields no significant gain on Harvey LAB, where objective online feedback is absent and baseline headroom is scarce. A/B testing a held-out retention rule reveals that the filtering threshold falls within measurement noise and inner-loop updates overfit visible feedback without generalizing to held-out tasks, illustrating how Recurva turns RSI from an implicit aspiration into an explicit, diagnosable experiment. Recurva will be open-sourced to support systematic and transparent RSI research."
+    },
+    {
+      "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+      "url": "https://huggingface.co/papers/2612.22854",
+      "published": "2026-12-18T07:29:51.832968",
+      "likes": 14,
+      "institution": "Zhejiang University221",
+      "paper_link": "https://arxiv.org/abs/2612.22854",
+      "code_link": "https://github.com/huggingface",
+      "abstract": "Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We introduce AudioGram, a benchmark with 618 cases across 12 tasks in speech, general audio, and music. Through a unified text-only interface, LLMs read spectrograms and write executable programs to synthesize sound without additional training or specialized audio models at inference time. Our automated evaluation uses human-verified annotations for understanding and combines specialist audio evaluators with rubric-based judging to separately assess perceptual quality and instruction adherence. Among 23 frontier LLMs, GPT~6.3 Astra leads in both generation and understanding. We observe domain-dependent asymmetries in reading and writing sound. The vast majority of models perform better at speech synthesis than at speech transcription, while the opposite trend emerges in music. These asymmetries reveal a broader capability gap: LLMs exhibit promising acoustic modeling abilities yet struggle to recover semantic content. Further experiments reveal that specialized renderers improve acoustic quality but can compromise content fidelity. Surprisingly, higher-resolution spectrogram images underperform numerical spectrograms, while native audio improves speech perception at the expense of fine-grained acoustic sensitivity. Our findings highlight the need for more general and balanced auditory intelligence in LLMs."
+    },
+    {
+      "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
+      "url": "https://huggingface.co/papers/2612.21694",
+      "published": "2026-12-18T07:29:51.832968",
+      "likes": 14,
+      "institution": "Multimedia Intelligent Processing Group in Communication University of China1",
+      "paper_link": "https://arxiv.org/abs/2612.21694",
+      "code_link": "https://github.com/huggingface",
+      "abstract": "Training-based instruction-guided video editing relies on paired supervision to learn the desired transformations while preserving unrelated content. However, existing data construction pipelines based on generative models may introduce unintended changes and limit the range of supported editing operations. To address these limitations, we introduce UE-Edit, a controllable data construction pipeline based on Unreal Engine. By explicitly modifying only the attributes targeted by each instruction while keeping other configurations unchanged, UE-Edit produces editing pairs with accurate visual correspondence and consistent non-target content. Its automated pipeline further enables scalable construction of UE-Edit-410K, comprising 410,445 triplets of source, instructions, and target videos across 41 UE scenes and 42 fine-grained editing types. Compared with VACE-1.3B, a representative generative model to construct paired data, UE-Edit achieves a 44.8* speedup while consuming less peak GPU memory. To bridge the appearance gap between rendered scenes and real-world videos, we propose Scene-Editing Decoupled Adaptation, which separates scene appearance modeling from shared editing capability learning. Extensive experiments demonstrate the effectiveness of our dataset and method in diverse editing tasks and their generalization to real-world videos."
+    },
+    {
+      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+      "url": "https://huggingface.co/papers/2612.29037",
+      "published": "2026-12-18T07:29:51.832968",
+      "likes": 12,
+      "institution": "intelligence++61",
+      "paper_link": "https://arxiv.org/abs/2612.29037",
+      "code_link": "https://github.com/huggingface",
+      "abstract": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations. DirectAct requires a single forward pass, with no noise sampling, velocity integration, or teacher distillation. We compare action generation methods in two Mixture-of-Transformers (MoT) models, Fast-WAM and a $\\pi$-style VLA based on $\\pi_{0.5}$. We match training data and budgets within each setting and retain the video prediction objective in Fast-WAM. On Fast-WAM/RoboTwin, both one-step integration of conventional flow matching and MeanFlow trail the ten-step baseline by over 12 percentage points in mean success rate, whereas DirectAct falls short by less than 0.25 points. On $\\pi$-style VLA/LIBERO, DirectAct trails the best method by just 0.5 percentage points. With Fast-WAM, DirectAct and ten-step flow matching achieve similar mean success rates across four real-world Franka tasks. On RoboTwin, DirectAct also reaches high closed-loop success rates earlier in training than the ten-step baseline. In controlled multi-route tests, DirectAct achieves comparable or higher closed-loop success than ten-step flow matching when each scene has one demonstrated route. Relative to ten-step flow matching, DirectAct speeds up the action expert by $7.74$ to $9.47\\times$ and the full policy by $1.19$ to $1.98\\times$ at a similar cost per training update. In both architectures, direct prediction combines strong control performance with efficient learning and inference without iterative denoising."
+    },
+    {
+      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+      "url": "https://huggingface.co/papers/2612.24235",
+      "published": "2026-12-18T07:29:51.832968",
+      "likes": 12,
+      "institution": "Robbyant01",
+      "paper_link": "https://arxiv.org/abs/2612.24235",
+      "code_link": "https://github.com/huggingface",
+      "abstract": "Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution remains bottlenecked by imprecise action proposals causing irreversible failures beyond post-hoc intervention. In this work, we propose ARISE (Action Rehearsal with Iterative Stage-wise Evolution), in which a VLM inspects each proposed tool-center-point (TCP) trajectory before execution. Using images and on-demand 3D point queries, the VLM assesses the trajectory's expected physical consequences and decides whether to execute it unchanged or revise it. To guide rehearsal, we organize natural-language instructions into a stage-structured skill tree that shares physical stage modules across tasks, specifying what to check, how to revise proposed motions, and when each stage is complete. ARISE automatically builds and evolves this tree from logged rollouts via offline recursive self-improvement (RSI), attributing failures to their causal stages, consolidating recurring corrections into shared modules, and selectively validating revisions before retaining them. After three RSI rounds, ARISE improves frozen $\\pi_{0.5}$ on RoboTwin 2.0 Hard to 94.2% (+17.4 pp) and InternW0-$\\Delta$ on RoboDojo to 58.1% (+34.1 pp), while maintaining a skill tree with only 42% of the words in equivalent flat per-task prompts. The evolved skill tree also transfers zero-shot to unseen action sources, lifting LingBot-VLA2 to 96.0% on RoboTwin and even a frontier VLM (GPT-6.2) from 3/10 under direct control to 10/10 when rehearsing its own action proposals on a physical Franka FR3."
+    },
+    {
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "url": "https://huggingface.co/papers/2612.29005",
+      "published": "2026-12-18T07:29:51.832968",
+      "likes": 11,
+      "institution": "Agentic Behavioral Perception11",
+      "paper_link": "https://arxiv.org/abs/2612.29005",
+      "code_link": "https://github.com/huggingface",
+      "abstract": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams. We build DyadKit, a multimodal extraction and query engine for dyadic video, and SubtleLens, a controlled testbed for harness evolution. Across cost-efficient frontier LLMs on held-out dialogues, our study reveals consistent patterns. Unguided agents agree far more with peers than with humans, missing most human shifts. Exposing all multimodal signals without guidance fails to lift attribution over video alone, while motion cues alone still keep most video timing recall. Under controlled evolution, an editor co-evolves concise guidelines and Python tools lifting both discovery and attribution. Frozen harnesses evolved on a single base model transfer zero-shot across held-out families, lifting third-person shifts and hidden private self-reports alike. Evolved workflows unify detector use and visual batching, while broad shift discovery and tight-budget salience ranking remain unresolved open challenges."
+    },
+    {
+      "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+      "url": "https://huggingface.co/papers/2612.28983",
+      "published": "2026-12-18T07:29:51.832968",
+      "likes": 11,
+      "institution": "X-Humanoid11",
+      "paper_link": "https://arxiv.org/abs/2612.28983",
+      "code_link": "https://github.com/huggingface",
+      "abstract": "Scaling embodied intelligence requires extensive interaction with the physical world, yet collecting robot experiences and repeatedly executing candidate behaviors in real environments remain costly. Generative world models offer a complementary route to scalable interaction, but extending them from localized manipulation to open-world settings requires composable control, learning from heterogeneous supervision, and persistent scene context. We introduce Pelican-Sim 2.0, a unified world model simulator that predicts the visual consequences of specified actions or instructions across navigation, autonomous driving, robotic manipulation, and mobile manipulation. We represent global movement and local manipulation as composable visual action videos and model their coupled consequences with a three-stream diffusion transformer. A three-stage training strategy progressively adapts visual dynamics to general and embodied videos, learns factorized controls through cross-domain multi-task supervision, and models their coupled effects using jointly annotated mobile-manipulation trajectories. Our Agentic Keyframe Memory (AKM) module retrieves earlier views of relevant scenes and objects to guide generation beyond the recent observation window. Benefiting from these designs, Pelican-Sim 2.0 ranks first among the compared models on WorldOracle (SV Score on Core, Policy, and Long), WorldSimProbe (RMFA on RoboTwin T2 and T3), and HTEWorld (EWMScore), and leads the official TriWorldBench rankings for tri-view consistency (87.68) and task alignment (87.65). Its SV Score exceeds that of the best listed baseline by 5.53 to 10.53 points across the five WorldOracle settings. Its EWMScore of 64.50 surpasses WEM (Wan2.2) by 3.02 points. We will release our training code and model weights."
+    }
+  ]
+}
