@@ -1,14 +1,14 @@
 {
   "date": "2026-12-27",
-  "crawled_at": "2026-12-27T07:57:16.076942",
+  "crawled_at": "2026-12-27T18:44:09.926948",
   "total_papers": 10,
   "papers": [
     {
       "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
       "url": "https://huggingface.co/papers/2612.41291",
-      "published": "2026-12-27T07:57:03.761780",
-      "likes": 208,
-      "institution": "3dgameagentbench304",
+      "published": "2026-12-27T18:43:56.623085",
+      "likes": 229,
+      "institution": "3dgameagentbench368",
       "paper_link": "https://arxiv.org/abs/2612.41291",
       "code_link": "https://github.com/huggingface",
       "abstract": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery."
@@ -16,9 +16,9 @@
     {
       "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "url": "https://huggingface.co/papers/2612.41450",
-      "published": "2026-12-27T07:57:03.761780",
-      "likes": 181,
-      "institution": "Natural and Artificial Intelligence Lab475",
+      "published": "2026-12-27T18:43:56.623085",
+      "likes": 186,
+      "institution": "Natural and Artificial Intelligence Lab627",
       "paper_link": "https://arxiv.org/abs/2612.41450",
       "code_link": "https://github.com/huggingface",
       "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: this https URL"
@@ -26,8 +26,8 @@
     {
       "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
       "url": "https://huggingface.co/papers/2612.32186",
-      "published": "2026-12-27T07:57:03.761780",
-      "likes": 77,
+      "published": "2026-12-27T18:43:56.623085",
+      "likes": 78,
       "institution": "·5 authors2",
       "paper_link": "https://arxiv.org/abs/2612.32186",
       "code_link": "https://github.com/huggingface",
@@ -36,9 +36,9 @@
     {
       "title": "Omni-Agent: Harnessing Agents for Any Modality",
       "url": "https://huggingface.co/papers/2612.35524",
-      "published": "2026-12-27T07:57:03.761780",
-      "likes": 66,
-      "institution": "Omni Verses191",
+      "published": "2026-12-27T18:43:56.623085",
+      "likes": 68,
+      "institution": "Omni Verses332",
       "paper_link": "https://arxiv.org/abs/2612.35524",
       "code_link": "https://github.com/huggingface",
       "abstract": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. Its Sense layer attaches perception operators to eleven such forms; they verify on the bytes how a file is decoded and read its content from coarse to fine. Its Mind layer solves each question along independent trajectories and, wherever these disagree, measures the files again. We score perception and answers separately on ten backbones, three GPT models and seven open-weight models from 9B to 552B parameters. Over a tools-only agent, Omni-Agent improves perception on hard tasks by 10.1 points and overall answer accuracy by 8.8 points on average, with gains on every backbone. With GPT-6.2-sol it reaches 98.1% perception accuracy and surpasses Claude Code with Claude Opus 5 by 12.5 points on hard tasks."
@@ -46,8 +46,8 @@
     {
       "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
       "url": "https://huggingface.co/papers/2612.31967",
-      "published": "2026-12-27T07:57:03.761780",
-      "likes": 59,
+      "published": "2026-12-27T18:43:56.623085",
+      "likes": 61,
       "institution": "·12 authors632",
       "paper_link": "https://arxiv.org/abs/2612.31967",
       "code_link": "https://github.com/huggingface",
@@ -56,7 +56,7 @@
     {
       "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
       "url": "https://huggingface.co/papers/2612.39353",
-      "published": "2026-12-27T07:57:03.761780",
+      "published": "2026-12-27T18:43:56.623085",
       "likes": 48,
       "institution": "Shanghai AI Laboratory442",
       "paper_link": "https://arxiv.org/abs/2612.39353",
@@ -66,17 +66,27 @@
     {
       "title": "WorldVerse: Any Views To Compose, One World To Traverse",
       "url": "https://huggingface.co/papers/2612.39578",
-      "published": "2026-12-27T07:57:03.761780",
+      "published": "2026-12-27T18:43:56.623085",
       "likes": 37,
-      "institution": "Chinese Academic of Science Institute of Automation322",
+      "institution": "Chinese Academic of Science Institute of Automation342",
       "paper_link": "https://arxiv.org/abs/2612.39578",
       "code_link": "https://github.com/huggingface",
       "abstract": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and bidirectional joint attention decouple views from sequential clips to compose discrete, continuous, and hybrid layouts in one pass. Second, Rank-Based Rotary Positional Encoding (RankRoPE) replaces frame indices with pose ranks for trajectory smoothness, permutation invariance, and spatial memory across revisits. Third, unified 3D rendering guidance injects point-cloud or 3D Gaussian Splatting (3DGS) priors alongside Plücker rays and camera-only training to preserve generative priors across unobserved and corrupted regions. We further adapt WorldVerse into a 4-step autoregressive variant for streaming, long-horizon exploration. Experiments show that WorldVerse excels in single-image exploration with precise camera control and spatial memory, sparse-view novel view synthesis, and 3DGS enhancement. Our project page is available at this https URL ."
     },
     {
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "url": "https://huggingface.co/papers/2612.41443",
+      "published": "2026-12-27T18:43:56.623085",
+      "likes": 35,
+      "institution": "Show Lab1702",
+      "paper_link": "https://arxiv.org/abs/2612.41443",
+      "code_link": "https://github.com/huggingface",
+      "abstract": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps, while a user-set adherence strength decides how closely each reference is followed, even after distillation to four steps. For the output, a Feature-Coupled Streaming Decoder maps the internal features of the frozen backbone straight to pixels with 2D convolutions and fuses them over time to keep motion smooth. At the same overall quality as an otherwise identical model with the 3D VAE, PixRenderer runs twice as fast on a single GPU, needs nearly half the peak memory, and responds 2.3x sooner. On two workstation GPUs, it reaches real time at 25.65 FPS. It also outperforms streaming renderers of similar size in general rendering, long-horizon rollouts, and geometry-conflict control, showing that speed need not come at the expense of quality or control."
+    },
+    {
       "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
       "url": "https://huggingface.co/papers/2612.41368",
-      "published": "2026-12-27T07:57:03.761780",
+      "published": "2026-12-27T18:43:56.623085",
       "likes": 34,
       "institution": "Kling-Keye4",
       "paper_link": "https://arxiv.org/abs/2612.41368",
@@ -84,19 +94,9 @@
       "abstract": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at $h_0$ to 79.5% (+27.1 pp across $h_1$--$h_5$, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67$\\times$ (40 $\\to$ 24) and SFT length (155.9k $\\to$ 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses."
     },
     {
-      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-      "url": "https://huggingface.co/papers/2612.41443",
-      "published": "2026-12-27T07:57:03.761780",
-      "likes": 32,
-      "institution": "Show Lab1702",
-      "paper_link": "https://arxiv.org/abs/2612.41443",
-      "code_link": "https://github.com/huggingface",
-      "abstract": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps, while a user-set adherence strength decides how closely each reference is followed, even after distillation to four steps. For the output, a Feature-Coupled Streaming Decoder maps the internal features of the frozen backbone straight to pixels with 2D convolutions and fuses them over time to keep motion smooth. At the same overall quality as an otherwise identical model with the 3D VAE, PixRenderer runs twice as fast on a single GPU, needs nearly half the peak memory, and responds 2.3x sooner. On two workstation GPUs, it reaches real time at 25.65 FPS. It also outperforms streaming renderers of similar size in general rendering, long-horizon rollouts, and geometry-conflict control, showing that speed need not come at the expense of quality or control."
-    },
-    {
       "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
       "url": "https://huggingface.co/papers/2612.38897",
-      "published": "2026-12-27T07:57:03.761780",
+      "published": "2026-12-27T18:43:56.623085",
       "likes": 32,
       "institution": "LMMs-Lab1.34k2",
       "paper_link": "https://arxiv.org/abs/2612.38897",
